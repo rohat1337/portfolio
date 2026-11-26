@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Rohat Bedikanli | Software Developer</title>
-  <meta name="description" content="Rohat Bedikanli, full stack software developer in Gävle, Sweden. Go, Python, TypeScript, React.">
+  <meta name="description" content="Rohat Bedikanli, full stack developer in Gävle, Sweden. I use agentic coding to ship production software fast. Go, Python, TypeScript, React Native.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -17,7 +17,7 @@
     <canvas class="hero__canvas" aria-hidden="true"></canvas>
     <div class="hero__content">
       <h1 class="hero__line hero__line--1">Hello, I'm <span>Rohat</span>.</h1>
-      <p class="hero__line hero__line--2">I'm a full stack software developer.</p>
+      <p class="hero__line hero__line--2">I'm a full stack developer who ships durable software fast with AI agents.</p>
       <a href="#about" class="cta">
         View my work
         <svg class="cta__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l-1.4 1.4 5.6 5.6H4v2h12.2l-5.6 5.6L12 20l8-8z"/></svg>
@@ -57,6 +57,12 @@
             In my spare time I build and run <a href="#projects">Titan</a>, a football prediction
             game live on the App Store and Google Play, from the Go backend to the store listing.
           </p>
+          <p class="about__blurb">
+            I build with agentic coding. Claude Code writes much of the code. I own the architecture,
+            the review and the guardrails: tests, typed schemas, idempotent money paths and
+            migrations that can be rolled back. With that setup I ship what used to take a team in
+            months, and it holds up in production.
+          </p>
         </div>
 
         <ul class="skills" aria-label="Skills">
@@ -64,8 +70,8 @@
           <li class="skill reveal"><img class="go" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-plain.svg" alt=""><span>GO</span></li>
           <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""><span>PYTHON</span></li>
           <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt=""><span>TYPESCRIPT</span></li>
-          <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt=""><span>JAVASCRIPT</span></li>
           <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""><span>REACT</span></li>
+          <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""><span>REACT NATIVE</span></li>
           <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt=""><span>C# / .NET</span></li>
           <li class="skill reveal"><img class="invert" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" alt=""><span>FLASK</span></li>
           <li class="skill reveal"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt=""><span>POSTGRESQL</span></li>
@@ -148,8 +154,7 @@
       <!-- Titan -->
       <article class="project project--left reveal">
         <a class="project__visual project__visual--titan" href="https://apps.apple.com/us/app/titan-football-prediction-game/id6761357779" target="_blank" rel="noopener" aria-label="Titan on the App Store">
-          <!-- Illustration. Swap for real screenshots: <img src="images/titan-1.png" alt="Titan matchday screen"> -->
-          <div class="phone">
+                    <div class="phone">
             <div class="phone__notch"></div>
             <div class="phone__screen">
               <div class="ui-top"><span>Matchday 14</span><span class="ui-coins">● 1,240</span></div>
@@ -171,20 +176,22 @@
         </a>
         <div class="project__info">
           <h3 class="project__title">Titan <span>/ Football Prediction Game</span></h3>
-          <p class="project__meta">2026 – present · Solo · ~600 commits · iOS &amp; Android</p>
+          <p class="project__meta">2026 – present · Solo · Built with Claude Code · iOS &amp; Android</p>
           <p class="project__desc">
             Turns real football matchdays into a game: call home, draw or away, earn coins, and
             spend them building your own football HQ. Includes Rift, a 3D survival mini-game in
             Three.js. Live in 8 languages.
           </p>
           <ul class="project__highlights">
+            <li>First commit to live on both stores in under 9 months, solo, with AI agents doing much of the coding</li>
             <li>Ledger-based, idempotent in-game economy: a result can never pay out twice</li>
             <li>Server-validated game runs with seeds and idempotency keys</li>
             <li>Economy tuned live from an admin dashboard, tested with a Go simulator</li>
+            <li>112 versioned schema migrations, 33 Go test suites, project-specific agent skills</li>
           </ul>
           <ul class="tags">
             <li>React Native</li><li>Expo</li><li>TypeScript</li><li>Three.js</li>
-            <li>Go</li><li>Fiber</li><li>PostgreSQL</li><li>PostHog</li>
+            <li>Go</li><li>Fiber</li><li>PostgreSQL</li><li>PostHog</li><li>Claude Code</li>
           </ul>
           <div class="project__links">
             <a class="link-btn" href="https://apps.apple.com/us/app/titan-football-prediction-game/id6761357779" target="_blank" rel="noopener">App Store</a>

@@ -277,7 +277,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   transition: transform 0.25s;
 }
 a.project__visual:hover { transform: scale(0.96); }
-.project__visual--titan { background: linear-gradient(135deg, #3216bb, #7b2ff7 60%, #ff4d5a); }
+.project__visual--titan { background: linear-gradient(90deg, rgba(10,17,40,0.55), rgba(10,17,40,0.1)), url("images/titan-hq.jpg") center / cover no-repeat, #0a1128; }
 .project__visual--sirius { background: linear-gradient(135deg, #0f3b6e, #1b6fb8 60%, #51a2e9); }
 
 .project__info {
